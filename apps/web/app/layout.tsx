@@ -1,3 +1,4 @@
+import Script from 'next/script';
 import { cookies } from 'next/headers';
 
 import { Toaster } from '@kit/ui/sonner';
@@ -21,6 +22,23 @@ export default async function RootLayout({
 
   return (
     <html lang={language} className={className}>
+      <head>
+        <Script
+          id="travelpayouts-script"
+          strategy="afterInteractive"
+          data-noptimize="1"
+          data-cfasync="false"
+          data-wpfc-render="false"
+          dangerouslySetInnerHTML={{
+            __html: `(function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.src = 'https://emrld.ltd/NTA1Mjg4.js?t=505288';
+      document.head.appendChild(script);
+  })();`,
+          }}
+        />
+      </head>
       <body>
         <RootProviders theme={theme} lang={language}>
           {children}

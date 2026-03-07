@@ -1,0 +1,28 @@
+{
+    "name": "@kit/travel",
+    "version": "0.0.1",
+    "private": true,
+    "scripts": {
+        "clean": "git clean -xdf .turbo node_modules",
+        "format": "prettier --check . --ignore-path ../../.gitignore",
+        "lint": "eslint",
+        "typecheck": "tsc --noEmit"
+    },
+    "exports": {
+        ".": "./src/index.ts",
+        "./lib/*": "./src/lib/*.ts",
+        "./mock-data/*": "./src/mock-data/*.ts"
+    },
+    "dependencies": {
+        "@kit/shared": "workspace:*"
+    },
+    "devDependencies": {
+        "@kit/eslint-config": "workspace:*",
+        "@kit/prettier-config": "workspace:*",
+        "@kit/tsconfig": "workspace:*",
+        "eslint": "catalog:default",
+        "prettier": "catalog:default",
+        "typescript": "catalog:default"
+    },
+    "prettier": "@kit/prettier-config"
+}

@@ -4,6 +4,18 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+catalogs:
+  default:
+    eslint:
+      specifier: ^9.0.0
+      version: 9.37.0
+    prettier:
+      specifier: ^3.6.2
+      version: 3.6.2
+    typescript:
+      specifier: ^5.9.3
+      version: 5.9.3
+
 overrides:
   react-is: 19.0.0
 
@@ -65,6 +77,9 @@ importers:
       '@kit/supabase':
         specifier: workspace:*
         version: link:../../packages/supabase
+      '@kit/travel':
+        specifier: workspace:*
+        version: link:../../packages/features/travel
       '@kit/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -316,6 +331,31 @@ importers:
       zod:
         specifier: ^3.25.32
         version: 3.25.76
+
+  packages/features/travel:
+    dependencies:
+      '@kit/shared':
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@kit/eslint-config':
+        specifier: workspace:*
+        version: link:../../../tooling/eslint
+      '@kit/prettier-config':
+        specifier: workspace:*
+        version: link:../../../tooling/prettier
+      '@kit/tsconfig':
+        specifier: workspace:*
+        version: link:../../../tooling/typescript
+      eslint:
+        specifier: catalog:default
+        version: 9.37.0(jiti@2.6.1)
+      prettier:
+        specifier: catalog:default
+        version: 3.6.2
+      typescript:
+        specifier: catalog:default
+        version: 5.9.3
 
   packages/i18n:
     dependencies:
@@ -7075,7 +7115,7 @@ snapshots:
   eslint@9.37.0(jiti@2.6.1):
     dependencies:
       '@eslint-community/eslint-utils': 4.9.0(eslint@9.37.0(jiti@2.6.1))
-      '@eslint-community/regexpp': 4.12.1
+      '@eslint-community/regexpp': 4.12.2
       '@eslint/config-array': 0.21.0
       '@eslint/config-helpers': 0.4.0
       '@eslint/core': 0.16.0

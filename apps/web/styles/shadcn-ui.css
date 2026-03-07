@@ -8,97 +8,116 @@
 
 @layer base {
     :root {
-        --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+        --font-sans: var(--font-outfit), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
         --font-heading: var(--font-sans);
 
-        --background: var(--color-white);
-        --foreground: var(--color-neutral-950);
+        /* Sand/Beige Off-White Background */
+        --background: oklch(0.98 0.01 75);
+        /* Deep Espresso/Charcoal Text */
+        --foreground: oklch(0.2 0.01 45);
 
-        --card: var(--color-white);
-        --card-foreground: var(--color-neutral-950);
+        --card: oklch(0.99 0.005 75);
+        --card-foreground: oklch(0.2 0.01 45);
 
-        --popover: var(--color-white);
-        --popover-foreground: var(--color-neutral-950);
+        --popover: oklch(0.99 0.005 75);
+        --popover-foreground: oklch(0.2 0.01 45);
 
-        --primary: var(--color-neutral-950);
-        --primary-foreground: var(--color-white);
+        /* Terracotta Primary */
+        --primary: oklch(0.65 0.15 45);
+        --primary-foreground: oklch(0.98 0.01 75);
 
-        --secondary: oklch(96.76% 0.0013 286.38);
-        --secondary-foreground: oklch(21.03% 0.0318 264.65);
+        /* Sage Green Secondary/Accents */
+        --secondary: oklch(0.94 0.03 160);
+        --secondary-foreground: oklch(0.35 0.08 160);
 
-        --muted: oklch(96.71% 0.0029 264.54);
-        --muted-foreground: oklch(55.13% 0.0233 264.36);
+        --muted: oklch(0.95 0.01 75);
+        --muted-foreground: oklch(0.55 0.02 75);
 
-        --accent: oklch(96.76% 0.0013 286.38);
-        --accent-foreground: oklch(21.03% 0.0318 264.65);
+        --accent: oklch(0.94 0.03 160);
+        --accent-foreground: oklch(0.35 0.08 160);
 
         --destructive: var(--color-red-500);
         --destructive-foreground: var(--color-white);
 
-        --border: var(--color-gray-100);
-        --input: var(--color-gray-200);
-        --ring: var(--color-neutral-800);
+        /* Soft warm gray borders */
+        --border: oklch(0.92 0.01 75);
+        --input: oklch(0.92 0.01 75);
+        --ring: oklch(0.65 0.15 45);
 
-        --radius: 0.5rem;
+        /* Increased softer radius */
+        --radius: 1rem;
 
-        --chart-1: var(--color-orange-400);
-        --chart-2: var(--color-teal-600);
-        --chart-3: var(--color-green-800);
-        --chart-4: var(--color-yellow-200);
-        --chart-5: var(--color-orange-200);
+        --chart-1: oklch(0.65 0.15 45);
+        /* Terracotta */
+        --chart-2: oklch(0.75 0.08 160);
+        /* Sage Green */
+        --chart-3: oklch(0.85 0.12 75);
+        /* Sand */
+        --chart-4: oklch(0.45 0.1 260);
+        /* Deep Blue Accent */
+        --chart-5: oklch(0.7 0.12 20);
+        /* Earthy Red */
 
-        --sidebar-background: var(--color-neutral-50);
-        --sidebar-foreground: oklch(37.05% 0.012 285.8);
-        --sidebar-primary: var(--color-neutral-950);
-        --sidebar-primary-foreground: var(--color-white);
-        --sidebar-accent: var(--color-neutral-100);
-        --sidebar-accent-foreground: var(--color-neutral-950);
-        --sidebar-border: var(--border);
-        --sidebar-ring: var(--color-blue-500);
+        --sidebar-background: oklch(0.98 0.01 75);
+        --sidebar-foreground: oklch(0.2 0.01 45);
+        --sidebar-primary: oklch(0.65 0.15 45);
+        --sidebar-primary-foreground: oklch(0.98 0.01 75);
+        --sidebar-accent: oklch(0.95 0.01 75);
+        --sidebar-accent-foreground: oklch(0.2 0.01 45);
+        --sidebar-border: oklch(0.92 0.01 75);
+        --sidebar-ring: oklch(0.65 0.15 45);
     }
 
     .dark {
-        --background: var(--color-neutral-900);
-        --foreground: var(--color-white);
+        /* Very Dark Warm Espresso Background */
+        --background: oklch(0.2 0.01 45);
+        --foreground: oklch(0.98 0.005 75);
 
-        --card: var(--color-neutral-900);
-        --card-foreground: var(--color-white);
+        --card: oklch(0.22 0.01 45);
+        --card-foreground: oklch(0.98 0.005 75);
 
-        --popover: var(--color-neutral-900);
-        --popover-foreground: var(--color-white);
+        --popover: oklch(0.22 0.01 45);
+        --popover-foreground: oklch(0.98 0.005 75);
 
-        --primary: var(--color-white);
-        --primary-foreground: var(--color-neutral-900);
+        /* Terracotta Primary */
+        --primary: oklch(0.65 0.15 45);
+        --primary-foreground: oklch(0.98 0.01 75);
 
-        --secondary: var(--color-neutral-800);
-        --secondary-foreground: oklch(98.43% 0.0017 247.84);
+        /* Darker Sage Green Secondary */
+        --secondary: oklch(0.3 0.05 160);
+        --secondary-foreground: oklch(0.94 0.03 160);
 
-        --muted: var(--color-neutral-800);
-        --muted-foreground: oklch(71.19% 0.0129 286.07);
+        --muted: oklch(0.28 0.01 45);
+        --muted-foreground: oklch(0.7 0.01 75);
 
-        --accent: var(--color-neutral-800);
-        --accent-foreground: oklch(98.48% 0 0);
+        --accent: oklch(0.3 0.05 160);
+        --accent-foreground: oklch(0.94 0.03 160);
 
         --destructive: var(--color-red-700);
         --destructive-foreground: var(--color-white);
 
-        --border: var(--color-neutral-800);
-        --input: var(--color-neutral-700);
-        --ring: oklch(87.09% 0.0055 286.29);
+        --border: oklch(0.3 0.01 45);
+        --input: oklch(0.28 0.01 45);
+        --ring: oklch(0.65 0.15 45);
 
-        --chart-1: var(--color-blue-600);
-        --chart-2: var(--color-emerald-400);
-        --chart-3: var(--color-orange-400);
-        --chart-4: var(--color-purple-500);
-        --chart-5: var(--color-pink-500);
+        --chart-1: oklch(0.65 0.15 45);
+        /* Terracotta */
+        --chart-2: oklch(0.75 0.08 160);
+        /* Sage Green */
+        --chart-3: oklch(0.85 0.12 75);
+        /* Sand */
+        --chart-4: oklch(0.45 0.1 260);
+        /* Deep Blue Accent */
+        --chart-5: oklch(0.7 0.12 20);
+        /* Earthy Red */
 
-        --sidebar-background: var(--color-neutral-900);
-        --sidebar-foreground: var(--color-white);
-        --sidebar-primary: var(--color-blue-500);
-        --sidebar-primary-foreground: var(--color-white);
-        --sidebar-accent: var(--color-neutral-800);
-        --sidebar-accent-foreground: var(--color-white);
-        --sidebar-border: var(--border);
-        --sidebar-ring: var(--color-blue-500);
+        --sidebar-background: oklch(0.2 0.01 45);
+        --sidebar-foreground: oklch(0.98 0.005 75);
+        --sidebar-primary: oklch(0.65 0.15 45);
+        --sidebar-primary-foreground: oklch(0.98 0.01 75);
+        --sidebar-accent: oklch(0.28 0.01 45);
+        --sidebar-accent-foreground: oklch(0.98 0.005 75);
+        --sidebar-border: oklch(0.3 0.01 45);
+        --sidebar-ring: oklch(0.65 0.15 45);
     }
 }
