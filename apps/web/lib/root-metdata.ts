@@ -19,6 +19,7 @@ export const generateRootMetadata = async (): Promise<Metadata> => {
     applicationName: appConfig.name,
     other: {
       'csrf-token': csrfToken,
+      'google-site-verification': '3siWT__byPmtfKwPGqx9b0BrvHZ08p9R6rIg79yl28I',
     },
     openGraph: {
       url: appConfig.url,
